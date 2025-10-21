@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block content %}
+<div class="row  container mt-2  d-flex justify-content-center align-items-center">
+       <div class="col-md-3 col-lg-5">
+          <div class="card shadow-sm p-4">
+                <h4 class="text-center mb-3">Login</h4>
+                <form action="" method="post">
+                  {% csrf_token %}
+                  {{form.as_p}}
+                  <input type="submit" class="btn btn-sm btn-success">
+                </form>
+          </div>
+      </div>
+</div>
+
+{% endblock %}
